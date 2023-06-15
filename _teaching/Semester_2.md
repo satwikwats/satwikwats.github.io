@@ -2,7 +2,7 @@
 title: "Physics Semester 2"
 collection: courses
 type: "Undergraduate course"
-permalink: /teaching/Semester
+permalink: /teaching/Semester_2
 venue: "Ashoka University, Physics Department"
 date: 2022-01-01
 location: "Haryana, India"
