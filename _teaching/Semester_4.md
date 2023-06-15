@@ -2,7 +2,7 @@
 title: "Physics Semester 4"
 collection: courses
 type: "Undergraduate course"
-permalink: /teaching/Semester_4
+permalink: /Courses/Semester_4
 venue: "Ashoka University, Physics Department"
 date: 2023-01-01
 location: "Haryana, India"
