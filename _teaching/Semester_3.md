@@ -1,5 +1,5 @@
 ---
-title: "PhysicsSemester 3"
+title: "Physics Semester 3"
 collection: Courses
 type: "Undergraduate Courses"
 permalink: /teaching/Semester_3
