@@ -1,9 +1,9 @@
 ---
-title: "Undergrad Sem 2"
+title: "Physics Semester 2"
 collection: Courses
-type: "Gateway Courses"
+type: "Undergraduate Courses"
 venue: "Ashoka University, Physics Department"
-
+date: 2022
 location: "Haryana, India"
 ---
 
