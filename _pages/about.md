@@ -28,7 +28,7 @@ redirect_from:
 <div>
 <p>I am an MSc physics student at the <b>University of Cologne</b> (Bonn–Cologne Graduate School scholarship) and a research intern in the <a href="https://www.ph2.uni-koeln.de/">Ando Lab</a>, II. Physikalisches Institut.</p>
 
-<p>I work on <b>superconducting proximity effects in topological insulators</b>. I make thin Bi₂Te₃/Nb samples in the cleanroom and measure them with low-temperature scanning tunnelling microscopy and spectroscopy (STM/STS). Alongside the measurements I model what the spectra should look like.</p>
+<p>I am currently working on <b>superconducting proximity effects in topological insulators</b>. I make nanowires on Bi₂Te₃/Nb samples in the cleanroom and measure them with low-temperature scanning tunnelling microscopy and spectroscopy (STM/STS). Alongside the measurements I use various models to best describe my data.</p>
 
 <p>Before Cologne I studied at <b>Ashoka University</b>, India (B.Sc. and post-graduate diploma). There I worked on magnetic skyrmions and spin waves with micromagnetic simulations, on the birefringence of liquid crystals near a phase transition, and on quantum transport in noisy potentials.</p>
 </div>
