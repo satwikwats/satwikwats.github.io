@@ -81,7 +81,7 @@ analytics:
 # Site Author
 author:
   name             : "Satwik Wats"
-  avatar           : ""   # put your photo in images/ and write its file name here, e.g. "satwik.jpg"
+  avatar           : "satwik.jpg"   # photo file in images/; set to "" to show an "SW" box instead
   bio              : "MSc physics, University of Cologne"
   location         : "Cologne, Germany"
   employer         :

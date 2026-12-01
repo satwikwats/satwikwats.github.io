@@ -125,4 +125,4 @@
     - what: "Computing"
       where: "Python (NumPy, Numba, SciPy, QuTiP), Fortran, MuMax3, ParaView, SAOImage DS9, LaTeX"
     - what: "Experimental"
-      where: "Low-temperature STM/STS (Nanonis), AFM, electron-beam lithography, thin-film growth and etching, MOKE, lock-in detection"
+      where: "Cleanroom nanofabrication (electron-beam lithography, thin-film growth, metal deposition, etching, lift-off), low-temperature STM/STS (Nanonis), AFM, MOKE, lock-in detection"

@@ -119,11 +119,12 @@ hr { border: 0; border-top: 1px dashed var(--faded); margin: 2rem 0; }
 .photo img,
 .photo .monogram {
   width: 170px;
-  height: 200px;
+  height: 220px;
   border: 1px solid var(--ink);
   padding: 6px;                      /* white-ish margin like a printed photo */
   background: var(--paper-dark);
   object-fit: cover;
+  object-position: 50% 35%;          /* crop around the face, not the exact centre */
   display: block;
 }
 .photo .monogram {

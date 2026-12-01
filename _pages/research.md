@@ -29,7 +29,7 @@ I study narrow, weaker-gap wires in our Bi₂Te₃/Nb samples with STS line cuts
 
 <p class="typed">2022 – 2026 &middot; with Dr. Susmita Saha</p>
 
-Skyrmions are small, stable whirls in the magnetisation of a thin magnetic film. Using micromagnetic simulations (MuMax3) I designed universal logic gates built from skyrmions ([J. Phys. D 2024](https://doi.org/10.1088/1361-6463/ad2e4f)), studied their gyration and breathing modes, and looked at how spin waves couple skyrmions over long distances, toward skyrmion–magnon hybrid qubits.
+Skyrmions are small, stable whirls in the magnetisation of a thin magnetic film. Using micromagnetic simulations (MuMax3) I designed universal logic gates built from skyrmions ([J. Phys. D 2024](https://doi.org/10.1088/1361-6463/ad2e4f)), studied their gyration and breathing modes, and studied spin waves travelling through a skyrmion lattice: the mixed skyrmion–spin-wave modes, and non-reciprocal propagation (different for the two directions) that can be tuned with the lattice spacing, defects and quasi-periodic order. This also points toward skyrmion–magnon hybrid qubits.
 
 ### Birefringence near the nematic–isotropic transition
 
