@@ -13,7 +13,7 @@ excerpt: "Research of Satwik Wats: STM/STS of proximitised topological insulator
 
 Bi₂Te₃ is a topological insulator: its inside is insulating, but its surface carries metallic states with spin locked to momentum. When a superconductor such as Nb is placed in contact with it, Cooper pairs leak into the topological surface states (the *proximity effect*), and the surface itself develops a superconducting gap. This combination is one of the proposed routes to Majorana modes.
 
-I grow thin Bi₂Te₃ films on sapphire, pattern Nb nanostructures on them with electron-beam lithography, and use a flip-chip and cleaving process to expose a clean surface for the STM. With STS at 0.4 K I measure how large the induced gap is and how it changes with film thickness and with magnetic field.
+I use thin Bi₂Te₃ films on sapphire, pattern Nb nanostructures on them with electron-beam lithography, and use a flip-chip and cleaving process to expose a clean surface for the STM. With STS at 0.4 K I measure how large the induced gap is and how it changes with film thickness and with magnetic field.
 
 ### Majorana modes from a segmented Fermi surface
 
