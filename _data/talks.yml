@@ -1,0 +1,32 @@
+# Talks and posters, newest first. Used by the Talks page.
+#
+# Fields:
+#   kind  : "Talk" or "Poster"
+#   title : title of the talk/poster
+#   event : conference or course
+#   place : institution / city
+#   date  : free text, e.g. "February 2025"
+
+- kind: "Poster"
+  title: "Skyrmion-magnon hybrid systems: toward qubit construction"
+  event: "International Conference on Magnetic Materials and Applications (ICMAGMA 2025)"
+  place: "Indian Institute of Science, Bengaluru"
+  date: "February 2025"
+
+- kind: "Talk"
+  title: "Lévy walks and anomalous diffusion"
+  event: "Non-Equilibrium Statistical Mechanics course"
+  place: "Ashoka University"
+  date: "Spring 2024"
+
+- kind: "Paper reading"
+  title: "Skyrmion logic gates (second prize)"
+  event: "Meera Memorial Paper Reading Competition"
+  place: "St. Stephen's College, Delhi"
+  date: "March 2023"
+
+- kind: "Poster"
+  title: "Skyrmion-based universal logic gates"
+  event: "1st International Conference on Recent Trends in Chemical Sciences and Sustainable Energy"
+  place: "National Institute of Technology Delhi"
+  date: "March 2023"

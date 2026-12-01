@@ -1,0 +1,65 @@
+---
+layout: notebook
+title: "Curriculum vitae"
+permalink: /cv/
+redirect_from:
+  - /resume
+---
+
+<!--
+  The CV is built from three data files:
+    _data/cv.yml            education, research, teaching, awards, projects, skills
+    _data/publications.yml  publications
+    _data/talks.yml         talks and posters
+  Edit those files; this page only arranges them.
+-->
+
+<p class="typed">{{ site.author.email | replace: "@", " [at] " }}</p>
+
+{% for section in site.data.cv %}
+
+  <h2>{{ section.heading }}</h2>
+
+  {% for e in section.entries %}
+  <div class="entry">
+    <div>
+      <div class="what">{{ e.what }}</div>
+      {% if e.where %}<div class="where">{{ e.where }}</div>{% endif %}
+      {% if e.details %}
+      <ul>
+        {% for d in e.details %}<li>{{ d }}</li>{% endfor %}
+      </ul>
+      {% endif %}
+    </div>
+    <div class="when">{{ e.when }}</div>
+  </div>
+  {% endfor %}
+
+  {% comment %} Publications and talks go right after "Research experience" {% endcomment %}
+  {% if section.heading == "Research experience" %}
+
+    <h2>Publications</h2>
+    <ol class="refs">
+    {% for p in site.data.publications %}
+      <li>
+        {{ p.authors | replace: "S. Wats", "<b>S. Wats</b>" }},
+        {% if p.link != "" %}<a class="title" href="{{ p.link }}">{{ p.title }}</a>{% else %}<span class="title">{{ p.title }}</span>{% endif %}{% if p.journal != "" %}, {{ p.journal }}{% endif %} ({{ p.year }}).
+        {% if p.status != "" %}<span class="status">[{{ p.status }}]</span>{% endif %}
+      </li>
+    {% endfor %}
+    </ol>
+
+    <h2>Talks and posters</h2>
+    {% for t in site.data.talks %}
+    <div class="entry">
+      <div>
+        <div class="what">{{ t.kind }}: {{ t.title }}</div>
+        <div class="where">{{ t.event }}, {{ t.place }}</div>
+      </div>
+      <div class="when">{{ t.date }}</div>
+    </div>
+    {% endfor %}
+
+  {% endif %}
+
+{% endfor %}

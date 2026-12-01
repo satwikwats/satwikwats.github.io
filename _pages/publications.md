@@ -1,16 +1,17 @@
 ---
-layout: archive
+layout: notebook
 title: "Publications"
 permalink: /publications/
-author_profile: true
 ---
 
-{% if author.googlescholar %}
-  You can also find my articles on <u><a href="{{author.googlescholar}}">my Google Scholar profile</a>.</u>
-{% endif %}
+<!-- The list comes from _data/publications.yml. Add a paper there, not here. -->
 
-{% include base_path %}
-
-{% for post in site.publications reversed %}
-  {% include archive-single.html %}
+<ol class="refs">
+{% for p in site.data.publications %}
+  <li>
+    {{ p.authors | replace: "S. Wats", "<b>S. Wats</b>" }},
+    {% if p.link != "" %}<a class="title" href="{{ p.link }}">{{ p.title }}</a>{% else %}<span class="title">{{ p.title }}</span>{% endif %}{% if p.journal != "" %}, {{ p.journal }}{% endif %} ({{ p.year }}).
+    {% if p.status != "" %}<span class="status">[{{ p.status }}]</span>{% endif %}
+  </li>
 {% endfor %}
+</ol>

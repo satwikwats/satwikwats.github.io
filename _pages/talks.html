@@ -1,16 +1,17 @@
 ---
-layout: archive
-title: "Talks and presentations"
+layout: notebook
+title: "Talks and posters"
 permalink: /talks/
-author_profile: true
 ---
 
-{% if site.talkmap_link == true %}
+<!-- The list comes from _data/talks.yml. Add a talk there, not here. -->
 
-<p style="text-decoration:underline;"><a href="/talkmap.html">See a map of all the places I've given a talk!</a></p>
-
-{% endif %}
-
-{% for post in site.talks reversed %}
-  {% include archive-single-talk.html %}
+{% for t in site.data.talks %}
+<div class="entry">
+  <div>
+    <div class="what">{{ t.kind }}: {{ t.title }}</div>
+    <div class="where">{{ t.event }}, {{ t.place }}</div>
+  </div>
+  <div class="when">{{ t.date }}</div>
+</div>
 {% endfor %}

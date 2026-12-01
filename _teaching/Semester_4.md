@@ -8,9 +8,9 @@ date: 2023-01-01
 location: "Haryana, India"
 ---
 
-This is a list of physics courses I did in my second semester.
+This is a list of physics courses I did in my fourth semester.
 
-Mathematical Phyiscs 2
+Mathematical Physics 2
 ======
 
 Special Relativity

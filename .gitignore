@@ -1,2 +1,5 @@
 _site/
 
+# never publish CV sources (they contain private details in comments) or macOS folder files
+*.tex
+.DS_Store

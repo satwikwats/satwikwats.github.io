@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Satwik Wats"
 title_separator          : "-"
 name                     : &name "Satwik Wats"
-description              : &description "Academic Website"
+description              : &description "Satwik Wats — MSc physics, University of Cologne"
 url                      : https://satwikwats.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "satwikwats/satwikwats.github.io"
@@ -81,13 +81,13 @@ analytics:
 # Site Author
 author:
   name             : "Satwik Wats"
-  avatar           : "profile.png"
-  bio              : "I am a 3rd year undergraduate physics major"
-  location         : "India"
+  avatar           : ""   # put your photo in images/ and write its file name here, e.g. "satwik.jpg"
+  bio              : "MSc physics, University of Cologne"
+  location         : "Cologne, Germany"
   employer         :
-  pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
-  googlescholar    : "http://yourfullgooglescholarurl.com"
-  email            :
+  pubmed           :
+  googlescholar    :
+  email            : "watssatwik4@gmail.com"
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
@@ -103,13 +103,13 @@ author:
   impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
   linkedin         :
-  orcid            : "http://orcid.org/yourorcidurl"
+  orcid            :
   pinterest        :
   soundcloud       :
   stackoverflow    : # http://stackoverflow.com/users/123456/username
   steam            :
   tumblr           :
-  twitter          : "replacethistwitterhandle"
+  twitter          :
   vine             :
   weibo            :
   xing             :
@@ -123,6 +123,8 @@ include:
   - _pages
   - files
 exclude:
+  - "*.tex"               # CV source files are kept out of the website
+  - _template_archive     # old template example pages, kept only for reference
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
@@ -196,7 +198,7 @@ defaults:
       path: ""
       type: posts
     values:
-      layout: single
+      layout: notebook
       author_profile: true
       read_time: true
       comments: true
@@ -207,14 +209,14 @@ defaults:
       path: ""
       type: pages
     values:
-      layout: single
+      layout: notebook
       author_profile: true
   # _teaching
   - scope:
       path: ""
       type: teaching
     values:
-      layout: single
+      layout: notebook
       author_profile: true
       share: true
       comments: true
@@ -223,7 +225,7 @@ defaults:
       path: ""
       type: publications
     values:
-      layout: single
+      layout: notebook
       author_profile: true
       share: true
       comments: true
@@ -232,7 +234,7 @@ defaults:
       path: ""
       type: portfolio
     values:
-      layout: single
+      layout: notebook
       author_profile: true
       share: true
       comment: true
@@ -241,7 +243,7 @@ defaults:
       path: ""
       type: talks
     values:
-      layout: talk
+      layout: notebook
       author_profile: true
       share: true
 
@@ -255,7 +257,7 @@ sass:
 permalink: /:categories/:title/
 # paginate: 5 # amount of posts to show
 # paginate_path: /page:num/
-timezone: America/Los_Angeles # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+timezone: Europe/Berlin # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 
 # Plugins

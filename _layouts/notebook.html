@@ -1,0 +1,55 @@
+<!doctype html>
+<!--
+  notebook.html — the one layout used by every page of the site.
+  It draws: header (name + menu), the page content, and a footer.
+  Colours and fonts live in assets/css/notebook.css.
+  The menu items come from _data/navigation.yml.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title and page.url != "/" %}{{ page.title }} - {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.excerpt | default: site.description | strip_html | strip_newlines | truncate: 160 }}">
+
+  <!-- Fonts: Courier Prime (typewriter, for headings) and EB Garamond (book serif, for text) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="{{ '/assets/css/notebook.css' | relative_url }}">
+</head>
+
+<body>
+  <div class="sheet">
+
+    <!-- Header: name on the left, menu on the right, double rule underneath -->
+    <header class="masthead">
+      <a class="site-name" href="{{ '/' | relative_url }}">{{ site.name }}</a>
+      <nav class="menu">
+        {% for link in site.data.navigation.main %}
+          <a href="{{ link.url | relative_url }}"{% if page.url == link.url %} class="here"{% endif %}>{{ link.title }}</a>
+        {% endfor %}
+      </nav>
+    </header>
+
+    <main>
+      {% if page.show_title != false %}
+        <h1 class="page-title">{{ page.title }}</h1>
+      {% endif %}
+      {{ content }}
+    </main>
+
+    <!-- Footer -->
+    <footer class="foot">
+      <span>&copy; {{ site.time | date: "%Y" }} {{ site.name }}</span>
+      <span>
+        {% if site.author.email %}<a href="mailto:{{ site.author.email }}">email</a> &middot; {% endif %}
+        {% if site.author.github %}<a href="https://github.com/{{ site.author.github }}">github</a> &middot; {% endif %}
+        last updated {{ site.time | date: "%d %b %Y" }}
+      </span>
+    </footer>
+
+  </div>
+</body>
+</html>

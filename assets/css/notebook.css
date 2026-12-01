@@ -1,0 +1,203 @@
+/*
+  notebook.css — the look of the whole site ("lab notebook" style).
+
+  To change the colours, edit only the five values in :root below.
+  Everything else uses these names.
+*/
+
+:root {
+  --paper: #f2ebdb;     /* page background: old cream paper          */
+  --paper-dark: #e6ddc7;/* boxes, photo frame: slightly darker paper */
+  --ink: #2b2925;       /* main text: dark brown-black ink           */
+  --faded: #5c574d;     /* dates, captions: faded ink                */
+  --red-ink: #7a2e22;   /* links and headings: oxblood red ink       */
+}
+
+/* ---------- Basic page ---------- */
+
+* { box-sizing: border-box; }
+
+html { font-size: 19px; }            /* 1rem = 19px; every size below is relative to this */
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "EB Garamond", Georgia, serif;
+  line-height: 1.55;
+}
+
+/* The "sheet" is the column that holds everything */
+.sheet {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 2rem 2rem 1.5rem;
+}
+
+/* ---------- Header ---------- */
+
+.masthead {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;                   /* menu drops under the name on narrow screens */
+  gap: 0.5rem 1.5rem;
+  border-bottom: 3px double var(--ink);
+  padding-bottom: 0.6rem;
+  margin-bottom: 2rem;
+}
+
+.site-name {
+  font-family: "Courier Prime", "Courier New", monospace;
+  font-size: 1.6rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.menu a {
+  font-family: "Courier Prime", "Courier New", monospace;
+  font-size: 0.8rem;
+  text-transform: lowercase;
+  color: var(--faded);
+  text-decoration: none;
+  margin-left: 1rem;
+}
+.menu a:first-child { margin-left: 0; }
+.menu a:hover,
+.menu a.here { color: var(--red-ink); text-decoration: underline; }
+
+/* ---------- Text ---------- */
+
+a { color: var(--red-ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+a:hover { color: var(--ink); }
+
+h1, h2, h3 {
+  font-family: "Courier Prime", "Courier New", monospace;
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+h1.page-title { font-size: 1.35rem; margin: 0 0 1.2rem; }
+
+/* Section headings look like a notebook entry: "— Heading" in red ink, dashed line under */
+h2 {
+  font-size: 1rem;
+  color: var(--red-ink);
+  border-bottom: 1px dashed var(--faded);
+  padding-bottom: 0.2rem;
+  margin: 2.2rem 0 0.9rem;
+}
+h2::before { content: "\2014\00a0"; }   /* an em dash and a space */
+
+h3 { font-size: 0.9rem; margin: 1.4rem 0 0.4rem; }
+
+p { margin: 0 0 0.9rem; }
+
+ul { padding-left: 1.2rem; margin: 0.3rem 0 0.9rem; }
+li { margin-bottom: 0.25rem; }
+
+hr { border: 0; border-top: 1px dashed var(--faded); margin: 2rem 0; }
+
+/* Small typewriter text for dates, places, tags */
+.typed {
+  font-family: "Courier Prime", "Courier New", monospace;
+  font-size: 0.75rem;
+  color: var(--faded);
+}
+
+/* ---------- Home page: photo next to the introduction ---------- */
+
+.intro {
+  display: grid;
+  grid-template-columns: 170px minmax(0, 1fr);
+  gap: 2rem;
+  align-items: start;
+}
+
+.photo img,
+.photo .monogram {
+  width: 170px;
+  height: 200px;
+  border: 1px solid var(--ink);
+  padding: 6px;                      /* white-ish margin like a printed photo */
+  background: var(--paper-dark);
+  object-fit: cover;
+  display: block;
+}
+.photo .monogram {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Courier Prime", monospace;
+  font-size: 2.4rem;
+  color: var(--faded);
+}
+.photo .caption { margin-top: 0.4rem; text-align: center; }
+
+/* A boxed note, used for "Currently working on" */
+.note {
+  border: 1px solid var(--ink);
+  background: var(--paper-dark);
+  padding: 0.9rem 1.1rem;
+  margin: 1.5rem 0;
+}
+.note .typed { display: block; margin-bottom: 0.3rem; color: var(--red-ink); }
+.note p:last-child { margin-bottom: 0; }
+.nowrap { white-space: nowrap; }        /* keeps a link and its arrow on one line */
+
+/* ---------- Lists of entries (CV, publications, talks) ----------
+   Each entry: text on the left, date on the right. */
+
+.entry {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 11rem;
+  gap: 1rem;
+  margin-bottom: 0.9rem;
+}
+.entry .when {
+  text-align: right;
+  font-family: "Courier Prime", "Courier New", monospace;
+  font-size: 0.75rem;
+  color: var(--faded);
+  padding-top: 0.2rem;
+}
+.entry .what { font-weight: 500; }
+.entry .where { font-style: italic; color: var(--faded); }
+.entry ul { margin-top: 0.2rem; margin-bottom: 0; }
+
+/* Publications: numbered like a reference list */
+.refs { padding-left: 1.6rem; }
+.refs li { margin-bottom: 0.8rem; padding-left: 0.3rem; }
+.refs li::marker { font-family: "Courier Prime", monospace; font-size: 0.8rem; color: var(--faded); }
+.refs .title { font-style: italic; }
+.refs .status { font-family: "Courier Prime", monospace; font-size: 0.72rem; color: var(--red-ink); }
+
+/* ---------- Footer ---------- */
+
+.foot {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  border-top: 3px double var(--ink);
+  margin-top: 3rem;
+  padding-top: 0.6rem;
+  font-family: "Courier Prime", "Courier New", monospace;
+  font-size: 0.7rem;
+  color: var(--faded);
+}
+.foot a { color: var(--faded); }
+
+/* ---------- Phones and narrow windows ---------- */
+
+@media (max-width: 640px) {
+  html { font-size: 17px; }
+  .sheet { padding: 1.2rem 1rem; }
+  .intro { grid-template-columns: 1fr; }          /* photo above the text */
+  .photo { justify-self: center; }                /* ...and centred         */
+  .entry { grid-template-columns: 1fr; gap: 0; }  /* date under the text  */
+  .entry .when { text-align: left; order: -1; }   /* ...actually above it  */
+  .menu a { margin-left: 0; margin-right: 0.8rem; }
+}

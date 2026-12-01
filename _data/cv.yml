@@ -1,0 +1,128 @@
+# CV content, taken from Satwik_Wats_CV.tex. Used by the CV page (_pages/cv.md).
+#
+# The file is a list of sections. Each section has a heading and a list of entries.
+# Each entry:
+#   what    : main line (bold)
+#   where   : second line (italic), optional
+#   when    : date on the right, optional
+#   details : list of bullet points, optional
+# Publications and talks are NOT here: they come from publications.yml and talks.yml.
+
+- heading: "Education"
+  entries:
+    - what: "M.Sc. Physics (BCGS scholarship)"
+      where: "Universität zu Köln and Rheinische Friedrich-Wilhelms-Universität Bonn"
+      when: "Oct 2025 – present"
+      details:
+        - "Specialisation in condensed matter physics and in foundations of quantum technologies: matter, light and information."
+    - what: "Post-Graduate Diploma in Advanced Studies and Research (DipASR)"
+      where: "Ashoka University"
+      when: "Aug 2024 – May 2025"
+      details:
+        - "CGPA 4.0/4.0. Graduated summa cum laude; Academic Excellence Award in physics."
+    - what: "B.Sc. (Hons) Physics"
+      where: "Ashoka University"
+      when: "Aug 2021 – May 2024"
+      details:
+        - "CGPA 3.72/4.0 (physics major 3.88/4.0). Graduated cum laude; Academic Excellence Award in physics."
+
+- heading: "Research experience"
+  entries:
+    - what: "Research intern, Ando Lab"
+      where: "II. Physikalisches Institut, University of Cologne"
+      when: "Jun 2026 – Jun 2027"
+      details:
+        - "Low-temperature STM/STS of proximitised Bi₂Te₃/Nb heterostructures; thin-film growth, electron-beam lithography and etching for the samples."
+    - what: "Skyrmion–magnon hybrid systems: toward qubit construction"
+      where: "Post-graduate diploma thesis, advisor Dr. Susmita Saha, Ashoka University"
+      when: "May 2025"
+      details:
+        - "Interactions of skyrmions (nanoscale swirling spin textures) with magnons, for possible use in qubit construction."
+        - "Feasibility of qubit state control and long-range coupling in a skyrmion–magnon hybrid system."
+    - what: "Birefringence measurements near the nematic–isotropic transition"
+      where: "Ashoka University"
+      when: ""
+      details:
+        - "Refined polarisation-dependent transmission measurements in a nematic liquid-crystal cell using optical chopping, lock-in detection and reference-beam normalisation."
+        - "Analysed birefringence and critical exponents near the clearing point; agreement with reported values within experimental uncertainty."
+    - what: "Transport of a quantum particle in a noisy potential with periodic modulation"
+      where: "Research assistant with Dr. Shovan Dutta, Raman Research Institute"
+      when: "Summer 2025"
+      details:
+        - "Spreading of a quantum particle in discrete versus continuum media."
+        - "Tilted noisy potential with periodic modulation, to see how band dynamics affect the spreading."
+
+- heading: "Teaching and other positions"
+  entries:
+    - what: "Research assistant, 'Designing pedagogical experiments in quantum and statistical physics'"
+      where: "Mphasis AI and Applied Tech Lab, Ashoka University"
+      when: "Summer 2026"
+    - what: "Teaching assistant, PHY-2020 Physics Lab 3: Optics, Oscillations and Thermodynamics"
+      where: "Ashoka University (instructor: Dr. Pramoda Kumar)"
+      when: "Spring 2025"
+    - what: "Teaching assistant, PHY-3010 Physics Lab 4: Quantum Mechanics and Statistical Mechanics"
+      where: "Ashoka University (instructor: Dr. Pramoda Kumar)"
+      when: "Fall 2024"
+    - what: "Teaching assistant, PHY-2020 Physics Lab 3: Optics, Oscillations and Thermodynamics"
+      where: "Ashoka University (instructor: Dr. Susmita Saha)"
+      when: "Spring 2024"
+
+- heading: "Awards and honours"
+  entries:
+    - what: "BCGS scholarship"
+      where: "Bonn-Cologne Graduate School of Physics and Astronomy"
+      when: "2025"
+    - what: "Academic Excellence Award in Physics"
+      where: "Ashoka University"
+      when: "2021 – 2024"
+    - what: "Second prize, Meera Memorial Paper Reading Competition"
+      where: "St. Stephen's College — for the paper \"Skyrmion logic gates\""
+      when: "Mar 2023"
+    - what: "Dean's List"
+      where: "Ashoka University — Spring 2022 to Spring 2024 (five semesters)"
+      when: "2022 – 2024"
+
+- heading: "Projects"
+  entries:
+    - what: "Superradiance in the Dicke framework"
+      where: "Open Quantum Systems and Quantum Information, Dr. Arjendu Pattanayak"
+      when: "Fall 2024"
+      details:
+        - "Dissipative phase transitions in light–matter systems with the Lindblad equation; superradiant transition shown through Wigner functions (QuTiP)."
+    - what: "Discovering phase transitions with unsupervised learning"
+      where: "with Dhruv Rohith Pisharody"
+      when: "Fall 2024"
+      details:
+        - "Unsupervised learning to identify phase transitions in spin-chain models."
+    - what: "Nucleation and spinodal decomposition"
+      where: "Advisor: Dr. Somendra Mohan Bhattacharjee"
+      when: "Spring 2024"
+      details:
+        - "Nucleation rates, and spinodal decomposition modelled with the Cahn–Hilliard equation."
+    - what: "Phase transitions in 2D spin systems"
+      where: "Advisors: Dr. Bikram Phookun and Philip Cherian"
+      when: "Fall 2023"
+      details:
+        - "2D classical Heisenberg and q-state Potts models, characterised with Lee–Kosterlitz analysis."
+    - what: "Gyration and breathing modes of skyrmions"
+      where: "Advisor: Dr. Susmita Saha"
+      when: "Fall 2023"
+    - what: "Nanoparticle synthesis and magnetic thin-film characterisation (MOKE)"
+      where: "Complex Magnetic Characterization Lab, Dr. Susmita Saha"
+      when: "Summer 2023"
+
+- heading: "Leadership"
+  entries:
+    - what: "President, Physics Society"
+      where: "Ashoka University — help desks, alumni talks, reading circles"
+      when: "2023 – 2024"
+    - what: "Vice-captain, volleyball team"
+      where: "Ashoka University"
+      when: "2022 – 2024"
+
+- heading: "Skills"
+  entries:
+    - what: "Computing"
+      where: "Python (NumPy, Numba, SciPy, QuTiP), Fortran, MuMax3, ParaView, SAOImage DS9, LaTeX"
+    - what: "Experimental"
+      where: "Low-temperature STM/STS (Nanonis), AFM, electron-beam lithography, thin-film growth and etching, MOKE, lock-in detection"

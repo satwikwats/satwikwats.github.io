@@ -1,12 +1,21 @@
 ---
-layout: archive
+layout: notebook
 title: "Courses"
 permalink: /teaching/
-author_profile: true
 ---
 
-{% include base_path %}
+<!-- Lists the pages in the _teaching folder (one page per semester), newest first.
+     This page is not in the top menu; add it to _data/navigation.yml if you want it there. -->
 
-{% for post in site.teaching reversed %}
-  {% include archive-single.html %}
+<p>Physics courses I took at Ashoka University, by semester.</p>
+
+{% assign semesters = site.teaching | sort: "date" | reverse %}
+{% for s in semesters %}
+<div class="entry">
+<div>
+<div class="what"><a href="{{ s.url | relative_url }}">{{ s.title }}</a></div>
+<div class="where">{{ s.venue }}</div>
+</div>
+<div class="when">{{ s.date | date: "%Y" }}</div>
+</div>
 {% endfor %}

@@ -1,0 +1,31 @@
+# Publications, newest first.
+# Used by the Publications page and (first 3 entries) by the home page.
+#
+# Fields:
+#   authors : author list as it should appear (your name is made bold automatically)
+#   title   : paper title
+#   journal : journal, volume, page/article number
+#   year    : year
+#   link    : DOI or journal link (leave empty "" if none)
+#   status  : leave empty for published papers; e.g. "in preparation" or "submitted"
+
+- authors: "A. Karandikar, S. Wats, and P. Kumar"
+  title: "Refinement of an experimental technique for measuring birefringence by the polarization-dependent transmission method"
+  journal: "Rev. Sci. Instrum. 97, 093903"
+  year: 2026
+  link: "https://doi.org/10.1063/5.0340266"
+  status: ""
+
+- authors: "S. Wats and S. Saha"
+  title: "Skyrmion based universal logic gates and computation operations"
+  journal: "J. Phys. D: Appl. Phys. 57, 245001"
+  year: 2024
+  link: "https://doi.org/10.1088/1361-6463/ad2e4f"
+  status: ""
+
+- authors: "S. Wats et al."
+  title: "Spin-wave mediated long-range coupling between skyrmions"
+  journal: ""
+  year: 2026
+  link: ""
+  status: "manuscript in preparation"
