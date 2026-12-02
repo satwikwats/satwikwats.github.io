@@ -10,7 +10,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if page.title and page.url != "/" %}{{ page.title }} - {% endif %}{{ site.title }}</title>
-  <meta name="description" content="{{ page.excerpt | default: site.description | strip_html | strip_newlines | truncate: 160 }}">
+  <meta name="description" content="{{ page.summary | default: page.excerpt | default: site.description | strip_html | strip_newlines | truncate: 160 }}">
 
   <!-- Fonts: Courier Prime (typewriter, for headings) and EB Garamond (book serif, for text) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -18,6 +18,22 @@
   <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="{{ '/assets/css/notebook.css' | relative_url }}">
+
+  <!-- Tab icon: "SW" in the site colours (SVG for modern browsers, PNG for the rest and for iPhone home screens) -->
+  <link rel="icon" href="{{ '/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="icon" href="{{ '/images/favicon-32.png' | relative_url }}" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="{{ '/images/apple-touch-icon.png' | relative_url }}">
+
+  <!-- Link previews: what WhatsApp, LinkedIn, Slack, email etc. show when someone pastes a link to this site.
+       They need full addresses (https://...), so site.url from _config.yml is put in front. -->
+  {% capture preview_text %}{{ page.summary | default: page.excerpt | default: site.description | strip_html | strip_newlines | truncate: 200 }}{% endcapture %}
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ site.name }}">
+  <meta property="og:title" content="{% if page.title and page.url != '/' %}{{ page.title }} - {% endif %}{{ site.name }}">
+  <meta property="og:description" content="{{ preview_text | strip }}">
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+  <meta property="og:image" content="{{ site.url }}/images/{{ site.author.avatar | default: 'apple-touch-icon.png' }}">
+  <meta name="twitter:card" content="summary">
   {% if page.math %}
   <!-- MathJax draws the equations ($$ ... $$ in the Markdown). Loaded only on pages with math: true -->
   <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
@@ -53,6 +69,8 @@
       <span>
         {% if site.author.email %}<a href="mailto:{{ site.author.email }}">email</a> &middot; {% endif %}
         {% if site.author.github %}<a href="https://github.com/{{ site.author.github }}">github</a> &middot; {% endif %}
+        {% if site.author.orcid %}<a href="{{ site.author.orcid }}">orcid</a> &middot; {% endif %}
+        {% if site.author.googlescholar %}<a href="{{ site.author.googlescholar }}">scholar</a> &middot; {% endif %}
         last updated {{ site.time | date: "%d %b %Y" }}
       </span>
     </footer>

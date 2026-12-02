@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Tab icon: "SW" in red ink on cream paper, matching the site -->
+  <rect x="2" y="2" width="60" height="60" fill="#f2ebdb" stroke="#2b2925" stroke-width="3"/>
+  <text x="32" y="43" text-anchor="middle" font-family="Courier New, Courier, monospace" font-weight="bold" font-size="30" fill="#7a2e22">SW</text>
+</svg>

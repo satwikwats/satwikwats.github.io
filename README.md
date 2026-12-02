@@ -17,7 +17,8 @@ GitHub Pages builds the site with Jekyll automatically every time `master` is pu
 | research page | `_pages/research.md` |
 | notes (one Markdown file per note; equations with `$$ ... $$`) | `_notes/` |
 | menu at the top | `_data/navigation.yml` |
-| name, email, photo, short bio | `_config.yml` (the `author:` block) |
+| name, email, photo, short bio, ORCID and Google Scholar links | `_config.yml` (the `author:` block) |
+| tab icon | `favicon.svg`, `images/favicon-32.png`, `images/apple-touch-icon.png` |
 | photo | `images/satwik.jpg` |
 | colours and fonts | `assets/css/notebook.css` (colours are the five values at the top) |
 | layout of every page (header, footer) | `_layouts/notebook.html` |

@@ -16,7 +16,7 @@ redirect_from:
   Edit those files; this page only arranges them.
 -->
 
-<p class="typed">{{ site.author.email | replace: "@", " [at] " }} &middot; <a href="{{ '/files/Satwik_Wats_CV.pdf' | relative_url }}">download CV as PDF</a></p>
+<p class="typed">{{ site.author.email | replace: "@", " [at] " }} &middot; <a href="{{ site.author.orcid }}">ORCID {{ site.author.orcid | remove: "https://orcid.org/" }}</a> &middot; <a href="{{ site.author.googlescholar }}">Google Scholar</a> &middot; <a href="{{ '/files/Satwik_Wats_CV.pdf' | relative_url }}">download CV as PDF</a></p>
 
 {% for section in site.data.cv %}
 

@@ -53,4 +53,5 @@ redirect_from:
 
 <h2>Contact</h2>
 
-<p class="typed">{{ site.author.email | replace: "@", " [at] " }} &middot; <a href="https://github.com/{{ site.author.github }}">github.com/{{ site.author.github }}</a></p>
+<p class="typed">{{ site.author.email | replace: "@", " [at] " }}<br>
+<a href="{{ site.author.googlescholar }}">Google Scholar</a> &middot; <a href="{{ site.author.orcid }}">ORCID {{ site.author.orcid | remove: "https://orcid.org/" }}</a> &middot; <a href="https://github.com/{{ site.author.github }}">GitHub</a></p>

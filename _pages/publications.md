@@ -6,6 +6,8 @@ permalink: /publications/
 
 <!-- The list comes from _data/publications.yml. Add a paper there, not here. -->
 
+<p class="typed">Also on <a href="{{ site.author.googlescholar }}">Google Scholar</a> and <a href="{{ site.author.orcid }}">ORCID</a>.</p>
+
 <ol class="refs">
 {% for p in site.data.publications %}
   <li>
