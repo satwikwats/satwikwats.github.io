@@ -18,6 +18,10 @@
   <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="{{ '/assets/css/notebook.css' | relative_url }}">
+  {% if page.math %}
+  <!-- MathJax draws the equations ($$ ... $$ in the Markdown). Loaded only on pages with math: true -->
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+  {% endif %}
 </head>
 
 <body>
@@ -36,6 +40,9 @@
     <main>
       {% if page.show_title != false %}
         <h1 class="page-title">{{ page.title }}</h1>
+        {% if page.collection == "notes" %}
+          <p class="typed">{{ page.date | date: "%d %B %Y" }} &middot; <a href="{{ '/notes/' | relative_url }}">all notes</a></p>
+        {% endif %}
       {% endif %}
       {{ content }}
     </main>

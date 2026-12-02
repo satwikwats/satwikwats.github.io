@@ -15,6 +15,7 @@ GitHub Pages builds the site with Jekyll automatically every time `master` is pu
 | CV: education, research, teaching, awards, projects, skills | `_data/cv.yml` |
 | text of the home page | `_pages/about.md` |
 | research page | `_pages/research.md` |
+| notes (one Markdown file per note; equations with `$$ ... $$`) | `_notes/` |
 | menu at the top | `_data/navigation.yml` |
 | name, email, photo, short bio | `_config.yml` (the `author:` block) |
 | photo | `images/satwik.jpg` |

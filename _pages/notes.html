@@ -1,0 +1,21 @@
+---
+layout: notebook
+title: "Notes"
+permalink: /notes/
+---
+
+<!-- Lists every file in _notes/, newest first.
+     To add a note: copy a file in _notes/, change the front matter (title, date, summary) and the text. -->
+
+<p>Short notes on physics I have worked through: the basics behind my experiments, written down so I can find them again.</p>
+
+{% assign notes = site.notes | sort: "date" | reverse %}
+{% for n in notes %}
+<div class="entry">
+<div>
+<div class="what"><a href="{{ n.url | relative_url }}">{{ n.title }}</a></div>
+<div class="where">{{ n.summary }}</div>
+</div>
+<div class="when">{{ n.date | date: "%d %b %Y" }}</div>
+</div>
+{% endfor %}

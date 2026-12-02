@@ -189,6 +189,9 @@ collections:
   talks:
     output: true
     permalink: /:collection/:path/
+  notes:                      # physics notes, one Markdown file each in _notes/
+    output: true
+    permalink: /:collection/:path/
 
 
 # Defaults
@@ -229,6 +232,13 @@ defaults:
       author_profile: true
       share: true
       comments: true
+  # _notes: notebook layout, equations switched on
+  - scope:
+      path: ""
+      type: notes
+    values:
+      layout: notebook
+      math: true
   # _portfolio
   - scope:
       path: ""

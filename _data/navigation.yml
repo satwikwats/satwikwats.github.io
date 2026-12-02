@@ -16,5 +16,8 @@ main:
   - title: "Teaching"
     url: /teaching/
 
+  - title: "Notes"
+    url: /notes/
+
   - title: "CV"
     url: /cv/
