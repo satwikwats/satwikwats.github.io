@@ -8,10 +8,10 @@ redirect_from:
 
 <!--
   The CV is built from four data files:
-    _data/cv.yml            education, research, other positions, awards, projects, skills
+    _data/cv.yml            education, research, awards, projects, skills
     _data/publications.yml  publications
     _data/talks.yml         talks and posters
-    _data/teaching.yml      teaching-assistant positions
+    _data/teaching.yml      teaching assistant and teaching-related positions
   The PDF is files/Satwik_Wats_CV.pdf (compiled from Satwik_Wats_CV.tex); replace it when the CV changes.
   Edit those files; this page only arranges them.
 -->
@@ -66,10 +66,10 @@ redirect_from:
     {% for c in site.data.teaching %}
     <div class="entry">
       <div>
-        <div class="what">Teaching assistant, {{ c.code }} {{ c.course }}</div>
-        <div class="where">{{ c.place }} (instructor: {{ c.instructor }})</div>
+        <div class="what">{{ c.role }}, {{ c.title }}</div>
+        <div class="where">{{ c.place }}{% if c.with != "" %} (instructor: {{ c.with }}){% endif %}</div>
       </div>
-      <div class="when">{{ c.semester }}</div>
+      <div class="when">{{ c.when }}</div>
     </div>
     {% endfor %}
 

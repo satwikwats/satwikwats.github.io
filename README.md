@@ -10,7 +10,7 @@ GitHub Pages builds the site with Jekyll automatically every time `master` is pu
 |---|---|
 | publications (home page, Publications page, CV) | `_data/publications.yml` |
 | talks and posters | `_data/talks.yml` |
-| teaching-assistant positions (Teaching page and CV) | `_data/teaching.yml` |
+| teaching and teaching-related work (Teaching page and CV) | `_data/teaching.yml` |
 | CV PDF ("download CV as PDF" on the CV page) | `files/Satwik_Wats_CV.pdf` — recompile `Satwik_Wats_CV.tex` and replace it |
 | CV: education, research, teaching, awards, projects, skills | `_data/cv.yml` |
 | text of the home page | `_pages/about.md` |

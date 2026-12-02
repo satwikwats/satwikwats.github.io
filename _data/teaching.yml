@@ -1,28 +1,34 @@
-# Teaching-assistant positions, newest first.
+# Teaching and teaching-related work, newest first.
 # Used by the Teaching page (_pages/teaching.html) and the CV page.
 #
 # Fields:
-#   code       : course code
-#   course     : course title
-#   semester   : e.g. "Spring 2025"
-#   place      : university
-#   instructor : course instructor
-#   details    : optional list of bullet points (what you did: lab sessions, grading, ...)
+#   role    : e.g. "Teaching assistant", "Research assistant"
+#   title   : course code and title, or project title
+#   place   : university / lab
+#   with    : instructor or supervisor (optional)
+#   when    : e.g. "Spring 2025"
+#   details : optional list of bullet points (what you did)
 
-- code: "PHY-2020"
-  course: "Physics Lab 3: Optics, Oscillations and Thermodynamics"
-  semester: "Spring 2025"
-  place: "Ashoka University"
-  instructor: "Dr. Pramoda Kumar"
+- role: "Research assistant"
+  title: "Designing pedagogical experiments in quantum and statistical physics"
+  place: "Mphasis AI and Applied Tech Lab, Ashoka University"
+  with: ""
+  when: "Summer 2026"
 
-- code: "PHY-3010"
-  course: "Physics Lab 4: Quantum Mechanics and Statistical Mechanics"
-  semester: "Fall 2024"
+- role: "Teaching assistant"
+  title: "PHY-2020 Physics Lab 3: Optics, Oscillations and Thermodynamics"
   place: "Ashoka University"
-  instructor: "Dr. Pramoda Kumar"
+  with: "Dr. Pramoda Kumar"
+  when: "Spring 2025"
 
-- code: "PHY-2020"
-  course: "Physics Lab 3: Optics, Oscillations and Thermodynamics"
-  semester: "Spring 2024"
+- role: "Teaching assistant"
+  title: "PHY-3010 Physics Lab 4: Quantum Mechanics and Statistical Mechanics"
   place: "Ashoka University"
-  instructor: "Dr. Susmita Saha"
+  with: "Dr. Pramoda Kumar"
+  when: "Fall 2024"
+
+- role: "Teaching assistant"
+  title: "PHY-2020 Physics Lab 3: Optics, Oscillations and Thermodynamics"
+  place: "Ashoka University"
+  with: "Dr. Susmita Saha"
+  when: "Spring 2024"

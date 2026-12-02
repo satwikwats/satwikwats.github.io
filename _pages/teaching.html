@@ -6,20 +6,20 @@ permalink: /teaching/
 
 <!-- The list comes from _data/teaching.yml. Add a course there, not here. -->
 
-<p>I have been a teaching assistant for the undergraduate physics laboratory courses at Ashoka University.</p>
+<p>I have been a teaching assistant for the undergraduate physics laboratory courses at Ashoka University, and worked on designing new teaching experiments in quantum and statistical physics.</p>
 
 {% for c in site.data.teaching %}
 <div class="entry">
 <div>
-<div class="what">{{ c.code }} &middot; {{ c.course }}</div>
-<div class="where">{{ c.place }}, instructor {{ c.instructor }}</div>
+<div class="what">{{ c.title }}</div>
+<div class="where">{{ c.role }} &middot; {{ c.place }}{% if c.with != "" %}, instructor {{ c.with }}{% endif %}</div>
 {% if c.details %}
 <ul>
 {% for d in c.details %}<li>{{ d }}</li>{% endfor %}
 </ul>
 {% endif %}
 </div>
-<div class="when">{{ c.semester }}</div>
+<div class="when">{{ c.when }}</div>
 </div>
 {% endfor %}
 
