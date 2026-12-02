@@ -22,7 +22,7 @@ $$
 
 with $$f$$ the Fermi function. The $$1 + A - B$$ factor counts charge: Andreev reflection adds one extra electron, normal reflection removes the one that came in.
 
-Inside the gap ($$|E| < \Delta$$) nothing is transmitted, so $$B = 1 - A$$ and
+Inside the gap ($$\lvert E \rvert < \Delta$$) nothing is transmitted, so $$B = 1 - A$$ and
 
 $$
 A(E) = \frac{\Delta^2}{E^2 + (\Delta^2 - E^2)(1 + 2Z^2)^2}.
@@ -32,7 +32,7 @@ $$
 
 - $$Z = 0$$ (clean contact): $$A = 1$$ inside the gap, and $$dI/dV$$ is twice the normal value there. This is the point-contact Andreev reflection regime.
 - $$Z \gg 1$$ (tunnel barrier): $$A \approx 0$$ and $$dI/dV$$ becomes proportional to the density of states of S, which for BCS is
-  $$N_s(E) / N_n = |E| / \sqrt{E^2 - \Delta^2}$$ for $$|E| > \Delta$$ and zero inside the gap.
+  $$N_s(E) / N_n = \lvert E \rvert / \sqrt{E^2 - \Delta^2}$$ for $$\lvert E \rvert > \Delta$$ and zero inside the gap.
 
 **Why this matters for STM.** The vacuum gap between tip and sample is an enormous barrier, so an STM is always deep in the $$Z \gg 1$$ limit. That is why STS measures the density of states directly, and why you do not see Andreev doubling in STM spectra.
 

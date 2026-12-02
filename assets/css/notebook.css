@@ -175,6 +175,9 @@ hr { border: 0; border-top: 1px dashed var(--faded); margin: 2rem 0; }
 .refs .title { font-style: italic; }
 .refs .status { font-family: "Courier Prime", monospace; font-size: 0.72rem; color: var(--red-ink); }
 
+/* Wide equations (MathJax) scroll sideways on small screens instead of being cut off */
+mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+
 /* ---------- Footer ---------- */
 
 .foot {
