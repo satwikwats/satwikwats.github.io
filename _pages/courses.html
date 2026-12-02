@@ -1,0 +1,21 @@
+---
+layout: notebook
+title: "Courses"
+permalink: /courses/
+---
+
+<!-- Lists the pages in the _teaching folder (one page per semester), newest first.
+     Linked from the bottom of the Teaching page, not from the top menu. -->
+
+<p>Physics courses I took at Ashoka University, by semester.</p>
+
+{% assign semesters = site.teaching | sort: "date" | reverse %}
+{% for s in semesters %}
+<div class="entry">
+<div>
+<div class="what"><a href="{{ s.url | relative_url }}">{{ s.title }}</a></div>
+<div class="where">{{ s.venue }}</div>
+</div>
+<div class="when">{{ s.date | date: "%Y" }}</div>
+</div>
+{% endfor %}

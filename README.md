@@ -10,6 +10,8 @@ GitHub Pages builds the site with Jekyll automatically every time `master` is pu
 |---|---|
 | publications (home page, Publications page, CV) | `_data/publications.yml` |
 | talks and posters | `_data/talks.yml` |
+| teaching-assistant positions (Teaching page and CV) | `_data/teaching.yml` |
+| CV PDF ("download CV as PDF" on the CV page) | `files/Satwik_Wats_CV.pdf` — recompile `Satwik_Wats_CV.tex` and replace it |
 | CV: education, research, teaching, awards, projects, skills | `_data/cv.yml` |
 | text of the home page | `_pages/about.md` |
 | research page | `_pages/research.md` |
@@ -20,7 +22,7 @@ GitHub Pages builds the site with Jekyll automatically every time `master` is pu
 | layout of every page (header, footer) | `_layouts/notebook.html` |
 
 The `.yml` files are plain lists; copy an existing entry and change the text.
-Course pages from Ashoka are in `_teaching/` (shown at `/teaching/`, not in the menu).
+Course pages from Ashoka are in `_teaching/`; they are listed at `/courses/`, linked from the Teaching page.
 
 ## Updating the site
 

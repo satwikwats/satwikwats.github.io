@@ -6,7 +6,8 @@
 #   where   : second line (italic), optional
 #   when    : date on the right, optional
 #   details : list of bullet points, optional
-# Publications and talks are NOT here: they come from publications.yml and talks.yml.
+# Publications, talks and teaching are NOT here: they come from
+# publications.yml, talks.yml and teaching.yml.
 
 - heading: "Education"
   entries:
@@ -52,20 +53,11 @@
         - "Spreading of a quantum particle in discrete versus continuum media."
         - "Tilted noisy potential with periodic modulation, to see how band dynamics affect the spreading."
 
-- heading: "Teaching and other positions"
+- heading: "Other positions"   # teaching-assistant positions are in teaching.yml
   entries:
     - what: "Research assistant, 'Designing pedagogical experiments in quantum and statistical physics'"
       where: "Mphasis AI and Applied Tech Lab, Ashoka University"
       when: "Summer 2026"
-    - what: "Teaching assistant, PHY-2020 Physics Lab 3: Optics, Oscillations and Thermodynamics"
-      where: "Ashoka University (instructor: Dr. Pramoda Kumar)"
-      when: "Spring 2025"
-    - what: "Teaching assistant, PHY-3010 Physics Lab 4: Quantum Mechanics and Statistical Mechanics"
-      where: "Ashoka University (instructor: Dr. Pramoda Kumar)"
-      when: "Fall 2024"
-    - what: "Teaching assistant, PHY-2020 Physics Lab 3: Optics, Oscillations and Thermodynamics"
-      where: "Ashoka University (instructor: Dr. Susmita Saha)"
-      when: "Spring 2024"
 
 - heading: "Awards and honours"
   entries:

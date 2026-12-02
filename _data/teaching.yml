@@ -1,0 +1,28 @@
+# Teaching-assistant positions, newest first.
+# Used by the Teaching page (_pages/teaching.html) and the CV page.
+#
+# Fields:
+#   code       : course code
+#   course     : course title
+#   semester   : e.g. "Spring 2025"
+#   place      : university
+#   instructor : course instructor
+#   details    : optional list of bullet points (what you did: lab sessions, grading, ...)
+
+- code: "PHY-2020"
+  course: "Physics Lab 3: Optics, Oscillations and Thermodynamics"
+  semester: "Spring 2025"
+  place: "Ashoka University"
+  instructor: "Dr. Pramoda Kumar"
+
+- code: "PHY-3010"
+  course: "Physics Lab 4: Quantum Mechanics and Statistical Mechanics"
+  semester: "Fall 2024"
+  place: "Ashoka University"
+  instructor: "Dr. Pramoda Kumar"
+
+- code: "PHY-2020"
+  course: "Physics Lab 3: Optics, Oscillations and Thermodynamics"
+  semester: "Spring 2024"
+  place: "Ashoka University"
+  instructor: "Dr. Susmita Saha"

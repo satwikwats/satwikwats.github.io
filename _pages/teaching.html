@@ -1,21 +1,28 @@
 ---
 layout: notebook
-title: "Courses"
+title: "Teaching"
 permalink: /teaching/
 ---
 
-<!-- Lists the pages in the _teaching folder (one page per semester), newest first.
-     This page is not in the top menu; add it to _data/navigation.yml if you want it there. -->
+<!-- The list comes from _data/teaching.yml. Add a course there, not here. -->
 
-<p>Physics courses I took at Ashoka University, by semester.</p>
+<p>I have been a teaching assistant for the undergraduate physics laboratory courses at Ashoka University.</p>
 
-{% assign semesters = site.teaching | sort: "date" | reverse %}
-{% for s in semesters %}
+{% for c in site.data.teaching %}
 <div class="entry">
 <div>
-<div class="what"><a href="{{ s.url | relative_url }}">{{ s.title }}</a></div>
-<div class="where">{{ s.venue }}</div>
+<div class="what">{{ c.code }} &middot; {{ c.course }}</div>
+<div class="where">{{ c.place }}, instructor {{ c.instructor }}</div>
+{% if c.details %}
+<ul>
+{% for d in c.details %}<li>{{ d }}</li>{% endfor %}
+</ul>
+{% endif %}
 </div>
-<div class="when">{{ s.date | date: "%Y" }}</div>
+<div class="when">{{ c.semester }}</div>
 </div>
 {% endfor %}
+
+<hr>
+
+<p class="typed">As a student: <a href="{{ '/courses/' | relative_url }}">physics courses I took at Ashoka University</a></p>
